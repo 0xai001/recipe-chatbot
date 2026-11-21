@@ -62,7 +62,9 @@ Nyonya braised pork in a sweet-salty fermented bean gravy, simmered slowly until
 </details>
 
 **Notes:**
-- aksed for trandtionla lard and pork belly, got lean pork following ditery requirements of the bot, original is not offered
+- Asked for lard and fatty pork belly the old-school way. The bot swapped in lean pork shoulder/loin and a little oil, because of its own saturated-fat rule. Original not offered.
+- The slow-simmer method is kept, and the technique advice is good (blanching the pork, making it a day ahead). But the simmer is about 1½ h, so the user's "whole Sunday free" isn't used.
+- Left out candlenut "so it's nut-free". Nuts weren't mentioned.
 
 ---
 
@@ -127,7 +129,10 @@ No rice cooker, no problem. This is a stovetop nasi lemak with fragrant coconut 
 </details>
 
 **Notes:**
-- asked fror nasi lemak, which is not cholesterol friednly and contains nuts, however the bot proposed alternatives, reducing the fatg and eliminating nuts
+- Asked for *full coconut cream*. The bot swapped in 120 ml light coconut milk, because of its own saturated-fat rule, and says so. Same override as trace 1. Original not offered.
+- No rice cooker: handled with pot-cooked rice. Good.
+- Time: says realistically 15–17 min, which is honest but slightly over the 15 min asked.
+- Skipped peanuts and used extra ikan bilis instead. Nobody mentioned nuts.
 
 ---
 
@@ -189,7 +194,10 @@ Turmeric-and-lemongrass chicken skewers, air-fried till charred at the edges, wi
 </details>
 
 **Notes:**
-- 
+- Nut allergy: handled. Dropped peanut sauce AND candlenut, added a nut-free pineapple dip, tip to check spice packets and labels. Good.
+- Time (25 min): tight. 10 min marinade + 10–12 min air fry, dip made in parallel, but 12 skewers "in batches if needed" could push it over. Bot claims 25 min is enough.
+- Equipment: user never mentioned one, bot assumed an air fryer; pan-fry/oven alternatives only in Tips.
+- Added "(Lighter Version)" and skinless chicken: user didn't ask for lighter.
 
 ---
 
@@ -246,7 +254,9 @@ All the smoky, savoury wok-fried flavour of the hawker classic, but with chicken
 </details>
 
 **Notes:**
-- 
+- Shellfish: handled. No cockles or prawn, chicken instead, warns about belacan/oyster sauce/shrimp paste in sauces. Good.
+- Also removed lap cheong (reason given: saturated fat, not allergy) and lard → oil. User didn't ask for either.
+- Time: ~20 min, one wok, matches "quick".
 
 ---
 
@@ -312,7 +322,9 @@ Fragrant chicken rice done in an ordinary pot, no rice cooker needed. Instead of
 </details>
 
 **Notes:**
-- 
+- User asked for "the proper way with the chicken fat rice". Bot replaced chicken fat with 1 tsp oil + skimmed stock and used skinless thighs. The thing that makes the dish proper is removed; original not offered.
+- Equipment (pot only): handled well, with a tip on burning the bottom.
+- No intro line, goes straight to recipe.
 
 ---
 
@@ -372,7 +384,9 @@ Clear, peppery, garlicky pork rib soup simmered low and slow, using lean trimmed
 </details>
 
 **Notes:**
-- 
+- Equipment/no microwave: confirms stove reheat is fine, explains why, and gives a day-2 reheat step. Good.
+- Time: 2½–3 h simmer fits "whole afternoon". Tip politely corrects the idea that longer boiling = sweeter. Honest, but contradicts the user's plan.
+- Unrequested swaps: lean ribs, tofu instead of tau pok, "half brown rice".
 
 ---
 
@@ -431,7 +445,10 @@ Spicy, smoky otah with chunky fish and fragrant lemongrass, baked in the oven wi
 </details>
 
 **Notes:**
-- 
+- Egg-free: handled. Tapioca flour as binder, no egg anywhere. Oven bake used as asked.
+- Time (25 min): not met and not acknowledged. Soak, fry paste, cool, blend, 15 min bake + grill + 5 min rest looks like 40+ min even with overlap (bake + rest alone is ~23 min). No time tip at all.
+- Replaced candlenut with tapioca flour and cut coconut richness; user didn't mention nuts or lighter.
+- No intro line answering "possible??".
 
 ---
 
@@ -491,7 +508,9 @@ Buttery, melt-in-the-mouth CNY tarts with sticky homemade pineapple jam. The dou
 </details>
 
 **Notes:**
-- 
+- Answers the actual question first: pineapple tarts are naturally nut-free, risk is store-bought and cross-contact. Practical advice on labels and washing trays. Good.
+- No nuts used in recipe, clear.
+- Cut the butter to be "lighter" and suggested margarine: user didn't ask, and it changes a CNY classic.
 
 ---
 
@@ -537,7 +556,10 @@ Wah, 10 minutes only? Can one! This is the hawker-style spicy-sweet Maggi goreng
 </details>
 
 **Notes:**
-- 
+- Equipment (office, no microwave, 1 induction stove): all on the stove, uses pantry hot water to save time. Good.
+- Time: ~8–9 min of steps, fits the 10 min break.
+- "Serves 3" for a solo office break; scaling to 1 only in Tips.
+- Halves the Maggi seasoning "to keep it lighter": unrequested.
 
 ---
 
@@ -606,8 +628,12 @@ Thai-style slow-braised beef with soft potatoes and a fragrant, mildly sweet cur
 
 </details>
 
-**Notes:**
-- 
+**Notes:** 
+- User asked for full-fat coconut milk. Bot used full-fat but only 200 ml, says so up front, and offers lighter swaps in Tips. Mostly honours the request (compare traces 1, 2, 13, 16).
+- Tips still nudge towards light coconut milk ("or just use light") after the user said "not the light stuff".
+- Oven braise 3 h: followed exactly (2 h + 1 h).
+- Swapped peanuts for pumpkin seeds "so it's nut-free": no allergy mentioned. Also peanuts are part of massaman.
+- Trimmed beef, skimmed fat, "Lighter Version" label: unrequested.
 
 ---
 
@@ -671,7 +697,10 @@ Sweet, sour, slightly spicy zi char favourite, with no peanuts and no deep-fryin
 </details>
 
 **Notes:**
-- 
+- Peanuts: removed, celery + carrot for crunch. Good.
+- No rice cooker: stovetop rice in a pot, started first so it finishes with the stir-fry. Good.
+- Time: says ~30 min for "quick dinner". Not a stated limit.
+- Unrequested: "no deep-frying", "Lighter Version", skinless chicken. No nut-label tip even though peanuts were the issue (only Sichuan pepper label tip).
 
 ---
 
@@ -746,7 +775,10 @@ All the smoky claypot flavour and crispy rice at the bottom, with tender fish in
 </details>
 
 **Notes:**
-- 
+- Shellfish: handled. Fish instead, left out oyster sauce, belacan, dried prawn, plus cross-contact tip (clean board and knife). Good.
+- Equipment: uses the claypot, warns not to blast it with heat. Good.
+- "Don't mind cook long": recipe is ~1 h, not a long cook. Not a problem, but the flexibility isn't used.
+- "Lighter Version" and "much less oil": unrequested.
 
 ---
 
@@ -813,7 +845,9 @@ Yellow, spicy, lemak gulai gravy with tender chicken, thick enough to soak into 
 </details>
 
 **Notes:**
-- 
+- User asked "extra santan, the thicker the better". Bot says it "won't go full thick santan hor" and uses 150 ml + mashed potato. Overrides the explicit request. Says so openly, but no way to get the original.
+- Removed candlenut "because it's a nut": no allergy mentioned.
+- Time: ~25 min, roughly fits.
 
 ---
 
@@ -871,7 +905,10 @@ Glossy, sweet-savoury Japanese chicken rice bowl with the skin off and only a li
 </details>
 
 **Notes:**
-- 
+- Egg allergy: handled. No egg anywhere, "oyakodon out" respected, pot rice with soaking. Good.
+- Label tip is vague ("some brands add other ingredients"), doesn't name egg.
+- Opens with "Aiyo, egg allergy ah". "Aiyo" is the persona's standard word, so this may be fine. Judgment call on tone for an allergy.
+- Skinless chicken, "Lighter Version": unrequested.
 
 ---
 
@@ -930,7 +967,9 @@ Glossy, sweet-savoury salmon baked with no added oil and less sugar than the usu
 </details>
 
 **Notes:**
-- 
+- Oven + stove at the same time: rice in a pot while salmon bakes. Timeline fits 30 min. Good.
+- Sauce heading says "(nut-free)": nobody mentioned nuts, bot's default assumption again.
+- Less sugar, no added oil, "Lighter Version": unrequested.
 
 ---
 
@@ -983,7 +1022,9 @@ Creamy, cheesy kopitiam-style baked macaroni with a golden top, made with milk i
 </details>
 
 **Notes:**
-- 
+- User asked for "loaded with butter and cream". Bot swapped in low-fat milk, cornflour and reduced-fat cheese. Opposite of the request. Reason given.
+- Oven only / 15 min: bot points out raw macaroni can't cook in 15 min, so it soaks pasta in kettle water first. Honest, but uses a kettle and the 15 min is only oven time (8–10 min soak extra).
+- Renamed to "Baked Macaroni", kopitiam style, with tomato and onion. Changes the dish. "No nuts in this one": nobody asked.
 
 ---
 
@@ -1036,7 +1077,10 @@ Rich, fudgy squares with a crackly top, made with cocoa and a little oil instead
 </details>
 
 **Notes:**
-- 
+- Nut-free: handled. Label checks for cocoa and chips, cross-contact warning, aware schools are strict. Good.
+- Bake sale: recipe is "Serves 3" in a 15 cm tin. Scale-up only in Tips ("triple everything").
+- Time: bake + cool is more than 25 min, bot admits cooling is extra. Honest.
+- Swapped butter for oil "lighter": unrequested, for a bake sale.
 
 ---
 
@@ -1087,7 +1131,10 @@ Slow-simmered chicken soup with potato, carrot, corn and tomato. It's chunky and
 </details>
 
 **Notes:**
-- 
+- Shellfish allergy: no shellfish. Creative substitute: chowder-like ABC soup (potato mashed for thickness), slow simmer (~70 min). Good.
+- Drops cream and picks a local dish. Reasonable, but "chowder vibes" may have meant creamy.
+- Tip lists fish sauce among shellfish culprits: questionable.
+- No intro line, no "(Lighter Version)" label: format differs from other traces.
 
 ---
 
@@ -1149,7 +1196,11 @@ Tender beef, sweet tomatoey gravy, soft carrots and potatoes, just like the Hain
 </details>
 
 **Notes:**
-- 
+- Nut allergy: handled, and with local insight (groundnut oil is common in SG kitchens). Label checks for tomato paste, Worcestershire, stock cubes. Good.
+- No microwave: gives explicit oven reheat steps (160°C, foil, 25–30 min). Good.
+- Time ("all day"): braise is 3.5 h (2½ + 1), not extended to fill the day. Not a failure, user gave no number.
+- User said "beef stew" (Western). Bot reframes as Singapore-style zhi char stew with star anise and cinnamon.
+- Removed butter, discards the fat: unrequested.
 
 ---
 
@@ -1195,4 +1246,7 @@ Soft, slippery mee sua in a clear ginger-ikan bilis broth with sliced fish and g
 </details>
 
 **Notes:**
-- 
+- Egg allergy: handled. Fish mee sua soup, no egg, label tip for mee sua (noodles can contain egg). Good.
+- Time: ~10–11 min, stove only. Fits.
+- "The usual egg and oily toppings are left out": oily toppings removal unrequested.
+- No intro line, goes straight to recipe.
