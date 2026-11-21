@@ -1,10 +1,10 @@
 # AI Evals in Practice — Recipe Chatbot Labs
 
-Coursework for **[AI Evals For Engineers & PMs](https://maven.com/parlance-labs/evals)** (Hamel Husain & Shreya Shankar), worked end to end and written up through a product lens.
+A personal project based on **[AI Evals For Engineers & PMs](https://maven.com/parlance-labs/evals)** (Hamel Husain & Shreya Shankar), worked end to end and written up through a product lens.
 
-This is homework on a toy bot, and I treat it that way. The point is to build first-hand judgment about how evaluation drives product decisions for LLM systems: what "good" means, which failures matter, and when something is ready to ship.
+This is a personal project on a toy bot, and I treat it that way. The point is to build first-hand judgment about how evaluation drives product decisions for LLM systems: what "good" means, which failures matter, and when something is ready to ship.
 
-Forked from the course's [recipe-chatbot](https://github.com/ai-evals-course/recipe-chatbot) starter. The bot scaffold, homework briefs and walkthroughs are the course's; the prompts, test sets, analysis and write-ups are mine.
+Forked from the course's [recipe-chatbot](https://github.com/ai-evals-course/recipe-chatbot) starter. The bot scaffold and the briefs and walkthroughs in `homeworks/` are the course's; the prompts, test sets, analysis and write-ups (in `modules/`) are mine.
 
 ---
 
@@ -27,24 +27,24 @@ A recipe assistant with a deliberate persona and constraints, chosen to create r
 | Nut-free, allergy-aware | Safety-critical — zero tolerance |
 | One recipe per reply, fixed format | Instruction-following under pressure |
 
-Bot: Claude Sonnet · Judge (from HW3): Claude Haiku — both called through [LiteLLM](https://github.com/BerriAI/litellm), so models are swappable via config
+Bot: Claude Sonnet · Judge (from Module 3): Claude Haiku — both called through [LiteLLM](https://github.com/BerriAI/litellm), so models are swappable via config
 
 ---
 
 ## Progress
 
-| # | Topic | Status | Write-up |
+| Module | Topic | Status | Write-up |
 |---|---|---|---|
-| HW1 | Prompt design, test set, baseline vs iteration | ✅ | [findings](homeworks/hw1/findings.md) |
-| HW2 | Error analysis & failure taxonomy | ⬜ | |
-| HW3 | LLM-as-Judge, judge calibration | ⬜ | |
-| HW4 | Retrieval evaluation (BM25, Recall@k, MRR) | ⬜ | |
-| HW5 | Agent failure analysis | ⬜ | |
+| 1 | Prompt design, test set, baseline vs iteration | ✅ | [findings](modules/01-prompt-engineering/findings.md) |
+| 2 | Error analysis & failure taxonomy | ✅ | [open coding](modules/02-error-analysis/open_coding.md) · [taxonomy](modules/02-error-analysis/failure_mode_taxonomy.md) |
+| 3 | LLM-as-Judge, judge calibration | ⬜ | |
+| 4 | Retrieval evaluation (BM25, Recall@k, MRR) | ⬜ | |
+| 5 | Agent failure analysis | ⬜ | |
 | Capstone | Evals for an agentic harness at enterprise scale | 🗓 Planned | |
 
 ---
 
-## HW1 — PM lens
+## Module 1 — PM lens
 
 > **Decision this eval informs:** Is prompt v2 safe to ship, and what is it costing us?
 >

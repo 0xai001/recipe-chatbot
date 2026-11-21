@@ -1,6 +1,6 @@
-# HW2 — Open coding
+# Module 2 — Open coding
 
-Run: `results/hw2_prompt_v2.json` · 20 queries from `homeworks/hw2/data/hw2_queries.csv`
+Run: `results/hw2_prompt_v2.json` · 20 queries from `modules/02-error-analysis/queries.csv`
 
 **How to code:** read the whole response, then write 1–3 short observations under *Notes*. Describe what you see ("recipe uses rice cooker though user has none"), not categories. Note good behaviour too. No fixing, no judging severity yet.
 

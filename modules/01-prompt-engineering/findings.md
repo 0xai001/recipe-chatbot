@@ -1,4 +1,4 @@
-# HW1 Findings — System Prompt v1 ("Singapore grandma")
+# Module 1 Findings — System Prompt v1 ("Singapore grandma")
 
 ## What I changed
 Replaced the 1-paragraph default prompt in `backend/system_prompt.md` with a structured prompt:

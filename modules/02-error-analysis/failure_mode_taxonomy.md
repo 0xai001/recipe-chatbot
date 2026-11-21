@@ -1,8 +1,8 @@
-<!-- for HW 2: failure mode taxonomy, built from open coding in homeworks/hw2/open_coding.md -->
+<!-- Module 2: failure mode taxonomy, built from open coding in open_coding.md (same folder) -->
 
 # Failure Mode Taxonomy
 
-> Built from the 20 open-coding notes in `homeworks/hw2/open_coding.md`. Run: `results/hw2_prompt_v2.json` (prompt at commit `9d7e7a2`), 20 queries. Counts are out of 20 traces and are directional only (small sample).
+> Built from the 20 open-coding notes in `open_coding.md`. Run: `results/hw2_prompt_v2.json` (prompt at commit `9d7e7a2`), 20 queries. Counts are out of 20 traces and are directional only (small sample).
 
 Failure modes of the Recipe Chatbot (Singlish "grandma" persona), for queries that vary along cuisine, dietary need, time limit and equipment. Each definition is written so a reviewer can answer yes or no for any trace.
 
