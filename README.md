@@ -37,7 +37,7 @@ Bot: Claude Sonnet · Judge (from Module 3): Claude Haiku — both called throug
 |---|---|---|---|
 | 1 | Prompt design, test set, baseline vs iteration | ✅ | [findings](modules/01-prompt-engineering/findings.md) |
 | 2 | Error analysis & failure taxonomy | ✅ | [open coding](modules/02-error-analysis/open_coding.md) · [taxonomy](modules/02-error-analysis/failure_mode_taxonomy.md) |
-| 3 | LLM-as-Judge, judge calibration | ⬜ | |
+| 3 | LLM-as-Judge, judge calibration | ✅ (labels AI-drafted, unreviewed) | [findings](modules/03-llm-judge/findings.md) |
 | 4 | Retrieval evaluation (BM25, Recall@k, MRR) | ⬜ | |
 | 5 | Agent failure analysis | ⬜ | |
 | Capstone | Evals for an agentic harness at enterprise scale | 🗓 Planned | |
