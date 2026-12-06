@@ -4,6 +4,10 @@
 
 **Short answer:** about 80% of responses adhere (95% CI 72–91%) on a deliberately hard query set. Treat this as a demonstration of the method, not a verified measurement: the human labels behind it were AI-drafted and I did not review them (see Limitations).
 
+![Left: on the test set the judge passes 83% of recipes labelled as following the diet (45 of 54) and fails 100% of those labelled as breaking it (12 of 12, 95% CI about 76–100%). Right: the judge's raw pass rate on 600 new traces is 66%; corrected for the judge's errors it is 80% (95% CI 72–91%).](tpr_tnr.png)
+
+*The judge is too strict: it wrongly fails about 1 in 6 good recipes, so the raw 66% understates the bot. The wide whisker on the 100% bar is because it rests on only 12 bad recipes.*
+
 ## What I did
 
 | Step | What |
