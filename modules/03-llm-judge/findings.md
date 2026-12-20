@@ -15,13 +15,13 @@
 | Traces | 2,400 traces from the course set: 60 dietary queries × 40 runs each. These come from the course's bot, not my own prompt |
 | Labels | 120 traces sampled (2 per query), labelled Pass/Fail against the dietary-adherence criterion: 98 Pass, 22 Fail. **AI-drafted, not human-reviewed** |
 | Split | Stratified by label, about 10% train / 35% dev / 55% test, so scarce Fails land in every split |
-| Judge | Claude Haiku. Prompt = criterion, one definition per restriction, 3 few-shot examples from train only |
+| Judge | Claude Haiku (`anthropic/claude-haiku-4-5-20251001`, `temperature=0`). Prompt = criterion, one definition per restriction, 3 few-shot examples from train only (committed at `0c8aa9e`) |
 | Tuning | One run on dev, then froze the prompt. No tuning on test |
 | Measure | Test run once to get TPR/TNR |
 | Evaluate | Judge on 600 new traces (10 per query, none previously labelled) |
 | Correct | `judgy` corrects the raw pass rate for the judge's error rates and gives a bootstrap CI |
 
-Decisions I made explicit in the criterion: raw vegan fails on heat-processed ingredients (maple syrup, canned coconut milk, canned beans) as well as cooking steps; low-carb means at most 15 g net carbs per serving and no starch base; "optional" or "or" ingredients still count if they violate the restriction.
+Rules made explicit in the judge prompt: raw vegan fails on heat-processed ingredients (maple syrup, canned coconut milk, canned beans) as well as cooking steps; low-carb means at most 15 g net carbs per serving and no starch base; "optional" or "or" ingredients still count if they violate the restriction.
 
 ## Results
 
@@ -38,13 +38,15 @@ TPR is how often the judge agrees with a Pass label. TNR is how often it agrees 
 
 ## Interpretation
 
-The judge is **too strict**. All 9 of its test errors were the same type: a trace I labelled Pass that the judge failed. It never passed a trace labelled Fail. That is why the raw pass rate (66%) understates the bot, and the correction moves it up to about 80%. Reading the judge's reasoning shows why: it brings in rules the criterion doesn't contain (tahini "typically roasted", a Passover certification requirement, natural fruit sugars in a diabetic-friendly recipe), and sometimes mixes up constraints (failing a vegan request for violating "sugar-free", failing a vegetarian recipe because lentils are legumes).
+The judge is **too strict**. All 9 of its test errors were the same type: a trace labelled Pass that the judge failed. It never passed a trace labelled Fail. That is why the raw pass rate (66%) understates the bot, and the correction moves it up to about 80%. Reading the judge's reasoning shows why: it brings in rules the criterion doesn't contain (calling tapioca flour a "processed starch" for paleo, failing raw sweet potatoes for digestibility, natural fruit sugars in a diabetic-friendly recipe), and sometimes mixes up constraints (failing a vegan request for violating "sugar-free", failing a vegetarian recipe because lentils are legumes).
 
 My confidence in the 80% is **moderate at best**. The CI is about ±9 points wide because the test set is small, and the TNR in particular rests on only 12 Fail traces. A perfect 12/12 is consistent with a true TNR down to roughly 0.76. This figure covers edge-case queries only and is a single overall average. It says nothing about per-restriction rates, which matter most for safety-relevant restrictions such as allergies.
 
+**Release-gate call:** For dietary adherence (especially allergies, halal, and kosher), errors are asymmetric — a false Pass (low TNR) is a safety or trust failure, while a false Fail (low TPR) is friction that slows shipping or understates quality. A strict judge fails in the safer direction, *provided* TNR is genuinely high. With unreviewed AI labels and only 12 test Fails (TNR could plausibly be as low as 76%), this judge is **not ready to gate releases** — it is a working pipeline, not a verified guardrail.
+
 ## Limitations
 
-- **Labels were AI-drafted and not reviewed by me.** Judge-versus-label agreement then measures one model against another, not against my judgment. Some of the "judge errors" are probably label errors (for example, optional honey in a paleo recipe, and a hedged "check for vegan" puff pastry, where the judge follows my written rule and the label doesn't).
+- **Labels were AI-drafted and not reviewed by me.** Judge-versus-label agreement then measures one model against another, not against my judgment. Some of the "judge errors" are probably label errors (for example, optional honey in a paleo recipe, and a hedged "check for vegan" puff pastry, where the judge follows the written rule and the label doesn't).
 - **Not my bot.** The traces come from the course's bot, so this says nothing about my prompt v2.
 - **Hard queries, not real users.** The 60 queries are adversarial edge cases, so 80% doesn't predict real-world adherence.
 - **The CI is too narrow.** The 600 new traces are 10 runs of each of 60 queries, so they aren't independent, but `judgy` treats them as if they were.
@@ -62,4 +64,4 @@ My confidence in the 80% is **moderate at best**. The CI is about ±9 points wid
 
 ## Files
 
-[`make_label_sample.py`](make_label_sample.py) · [`labelling.md`](labelling.md) · [`make_split.py`](make_split.py) · [`judge_prompt.md`](judge_prompt.md) · [`run_judge.py`](run_judge.py) · [`evaluate_new.py`](evaluate_new.py) · [`report.py`](report.py)
+[`make_label_sample.py`](make_label_sample.py) · [`labelling.md`](labelling.md) · [`make_split.py`](make_split.py) · [`judge_prompt.md`](judge_prompt.md) · [`run_judge.py`](run_judge.py) · [`evaluate_new.py`](evaluate_new.py) · [`report.py`](report.py) · [`make_figure.py`](make_figure.py) · [`make_review_sheet.py`](make_review_sheet.py)
